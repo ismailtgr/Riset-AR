@@ -1,0 +1,41 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>AR Topologi Jaringan</title>
+
+    <!-- A-Frame -->
+    <script src="https://aframe.io/releases/1.4.2/aframe.min.js"></script>
+
+    <!-- AR.js -->
+    <script src="https://cdn.jsdelivr.net/gh/AR-js-org/AR.js/aframe/build/aframe-ar.js"></script>
+  </head>
+
+  <body style="margin: 0px; overflow: hidden">
+    <a-scene embedded arjs>
+      <!-- Marker -->
+      <a-marker preset="hiro">
+        <!-- ROUTER -->
+        <a-entity
+          gltf-model="assets/models/router.glb"
+          position="-0.5 0 0"
+          scale="0.5 0.5 0.5"
+          rotation="0 0 0"
+        >
+        </a-entity>
+
+        <!-- PC -->
+        <a-entity
+          gltf-model="assets/models/personal_computer.glb"
+          position="0.5 0 0"
+          scale="0.5 0.5 0.5"
+          rotation="0 180 0"
+        >
+        </a-entity>
+      </a-marker>
+
+      <!-- Camera -->
+      <a-entity camera></a-entity>
+    </a-scene>
+  </body>
+</html>
